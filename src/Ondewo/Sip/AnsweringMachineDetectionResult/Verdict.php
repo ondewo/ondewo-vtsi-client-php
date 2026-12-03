@@ -8,7 +8,7 @@ namespace Ondewo\Sip\AnsweringMachineDetectionResult;
 use UnexpectedValueException;
 
 /**
- * Who or what answered the call
+ * <p>Who or what answered the call</p>
  *
  * Protobuf type <code>ondewo.sip.AnsweringMachineDetectionResult.Verdict</code>
  */

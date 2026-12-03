@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Request of <code>SipSetCallMediaControl</code>
+ * <p>Request of <code>SipSetCallMediaControl</code></p>
  *
  * Generated from protobuf message <code>ondewo.sip.SipSetCallMediaControlRequest</code>
  */

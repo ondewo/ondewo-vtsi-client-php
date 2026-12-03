@@ -8,7 +8,7 @@ namespace Ondewo\Sip\AnsweringMachineDetectionResult;
 use UnexpectedValueException;
 
 /**
- * What was done because of the verdict
+ * <p>What was done because of the verdict</p>
  *
  * Protobuf type <code>ondewo.sip.AnsweringMachineDetectionResult.ActionTaken</code>
  */

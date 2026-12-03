@@ -29,7 +29,9 @@ class UpdateCampaignRequest extends \Google\Protobuf\Internal\Message
      * <code>retry_delay</code>, <code>campaign_common_services_config</code> and
      * <code>campaign_sip_caller_config</code>, the last two also as any nested sub-path (e.g.
      * <code>campaign_common_services_config.nlu_vtsi_config.agent_name</code>,
-     * <code>campaign_sip_caller_config.sip_headers</code>). An empty mask, or an unknown, output-only
+     * <code>campaign_sip_caller_config.sip_headers</code>), <code>calling_window</code> (see
+     * <code>Campaign.calling_window</code>) and <code>outcome_configurations</code>, which replaces the whole
+     * list (a path below it is rejected). An empty mask, or an unknown, output-only
      * or immutable path (a nested path is checked against the message type it names), is rejected
      * with <code>INVALID_ARGUMENT</code> naming the path. A path in the mask with an unset value
      * writes the create default (<code>display_name</code> empty writes
@@ -108,7 +110,9 @@ class UpdateCampaignRequest extends \Google\Protobuf\Internal\Message
      *           <code>retry_delay</code>, <code>campaign_common_services_config</code> and
      *           <code>campaign_sip_caller_config</code>, the last two also as any nested sub-path (e.g.
      *           <code>campaign_common_services_config.nlu_vtsi_config.agent_name</code>,
-     *           <code>campaign_sip_caller_config.sip_headers</code>). An empty mask, or an unknown, output-only
+     *           <code>campaign_sip_caller_config.sip_headers</code>), <code>calling_window</code> (see
+     *           <code>Campaign.calling_window</code>) and <code>outcome_configurations</code>, which replaces the whole
+     *           list (a path below it is rejected). An empty mask, or an unknown, output-only
      *           or immutable path (a nested path is checked against the message type it names), is rejected
      *           with <code>INVALID_ARGUMENT</code> naming the path. A path in the mask with an unset value
      *           writes the create default (<code>display_name</code> empty writes
@@ -213,7 +217,9 @@ class UpdateCampaignRequest extends \Google\Protobuf\Internal\Message
      * <code>retry_delay</code>, <code>campaign_common_services_config</code> and
      * <code>campaign_sip_caller_config</code>, the last two also as any nested sub-path (e.g.
      * <code>campaign_common_services_config.nlu_vtsi_config.agent_name</code>,
-     * <code>campaign_sip_caller_config.sip_headers</code>). An empty mask, or an unknown, output-only
+     * <code>campaign_sip_caller_config.sip_headers</code>), <code>calling_window</code> (see
+     * <code>Campaign.calling_window</code>) and <code>outcome_configurations</code>, which replaces the whole
+     * list (a path below it is rejected). An empty mask, or an unknown, output-only
      * or immutable path (a nested path is checked against the message type it names), is rejected
      * with <code>INVALID_ARGUMENT</code> naming the path. A path in the mask with an unset value
      * writes the create default (<code>display_name</code> empty writes
@@ -284,7 +290,9 @@ class UpdateCampaignRequest extends \Google\Protobuf\Internal\Message
      * <code>retry_delay</code>, <code>campaign_common_services_config</code> and
      * <code>campaign_sip_caller_config</code>, the last two also as any nested sub-path (e.g.
      * <code>campaign_common_services_config.nlu_vtsi_config.agent_name</code>,
-     * <code>campaign_sip_caller_config.sip_headers</code>). An empty mask, or an unknown, output-only
+     * <code>campaign_sip_caller_config.sip_headers</code>), <code>calling_window</code> (see
+     * <code>Campaign.calling_window</code>) and <code>outcome_configurations</code>, which replaces the whole
+     * list (a path below it is rejected). An empty mask, or an unknown, output-only
      * or immutable path (a nested path is checked against the message type it names), is rejected
      * with <code>INVALID_ARGUMENT</code> naming the path. A path in the mask with an unset value
      * writes the create default (<code>display_name</code> empty writes

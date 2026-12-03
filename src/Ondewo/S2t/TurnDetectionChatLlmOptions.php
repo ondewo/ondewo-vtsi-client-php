@@ -10,7 +10,8 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts below and the transcription of the turn, whether the caller has finished.
+ * <p>TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts
+ * below and the transcription of the turn, whether the caller has finished.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.TurnDetectionChatLlmOptions</code>
  */

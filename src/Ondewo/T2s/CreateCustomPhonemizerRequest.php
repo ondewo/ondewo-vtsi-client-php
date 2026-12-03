@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * CreateCustomPhonemizerRequest message represents the request for creating a custom phonemizer.
+ * <p>CreateCustomPhonemizerRequest message represents the request for creating a custom phonemizer.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.CreateCustomPhonemizerRequest</code>
  */

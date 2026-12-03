@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Version information of the service
+ * <p>Version information of the service</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.T2SGetServiceInfoResponse</code>
  */

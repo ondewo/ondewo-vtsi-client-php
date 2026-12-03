@@ -10,7 +10,8 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Request to delete a CCAI service project If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
+ * Request to delete a CCAI service project
+ * If a deployed CCAI service project was deleted then it was undeployed beforehand automatically
  *
  * Generated from protobuf message <code>ondewo.nlu.DeleteCcaiProjectRequest</code>
  */

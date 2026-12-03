@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Response message to list available domains
+ * <p>Response message to list available domains</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.ListS2tDomainsResponse</code>
  */

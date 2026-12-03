@@ -8,7 +8,7 @@ namespace Ondewo\Sip;
 use UnexpectedValueException;
 
 /**
- * Outcome of a warm transfer that the bot tells the caller
+ * <p>Outcome of a warm transfer that the bot tells the caller</p>
  *
  * Protobuf type <code>ondewo.sip.SipWarmTransferOutcome</code>
  */

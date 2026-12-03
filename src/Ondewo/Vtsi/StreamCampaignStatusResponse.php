@@ -19,7 +19,8 @@ class StreamCampaignStatusResponse extends \Google\Protobuf\Internal\Message
     /**
      * Campaigns that changed (every matching campaign in the snapshot), with their statistics. The call
      * defaults <code>campaign_common_services_config</code> and <code>campaign_sip_caller_config</code>
-     * are always left unset here; read them with <code>GetCampaign</code>.
+     * and <code>outcome_configurations</code> are always left unset here; read them with
+     * <code>GetCampaign</code>.
      *
      * Generated from protobuf field <code>repeated .ondewo.vtsi.Campaign campaigns = 1;</code>
      */
@@ -68,7 +69,8 @@ class StreamCampaignStatusResponse extends \Google\Protobuf\Internal\Message
      *     @type \Ondewo\Vtsi\Campaign[] $campaigns
      *           Campaigns that changed (every matching campaign in the snapshot), with their statistics. The call
      *           defaults <code>campaign_common_services_config</code> and <code>campaign_sip_caller_config</code>
-     *           are always left unset here; read them with <code>GetCampaign</code>.
+     *           and <code>outcome_configurations</code> are always left unset here; read them with
+     *           <code>GetCampaign</code>.
      *     @type \Ondewo\Vtsi\CampaignCall[] $campaign_calls
      *           Campaign calls that changed, when <code>include_calls</code> is set.
      *     @type string[] $deleted_campaign_names
@@ -93,7 +95,8 @@ class StreamCampaignStatusResponse extends \Google\Protobuf\Internal\Message
     /**
      * Campaigns that changed (every matching campaign in the snapshot), with their statistics. The call
      * defaults <code>campaign_common_services_config</code> and <code>campaign_sip_caller_config</code>
-     * are always left unset here; read them with <code>GetCampaign</code>.
+     * and <code>outcome_configurations</code> are always left unset here; read them with
+     * <code>GetCampaign</code>.
      *
      * Generated from protobuf field <code>repeated .ondewo.vtsi.Campaign campaigns = 1;</code>
      * @return RepeatedField<\Ondewo\Vtsi\Campaign>
@@ -106,7 +109,8 @@ class StreamCampaignStatusResponse extends \Google\Protobuf\Internal\Message
     /**
      * Campaigns that changed (every matching campaign in the snapshot), with their statistics. The call
      * defaults <code>campaign_common_services_config</code> and <code>campaign_sip_caller_config</code>
-     * are always left unset here; read them with <code>GetCampaign</code>.
+     * and <code>outcome_configurations</code> are always left unset here; read them with
+     * <code>GetCampaign</code>.
      *
      * Generated from protobuf field <code>repeated .ondewo.vtsi.Campaign campaigns = 1;</code>
      * @param \Ondewo\Vtsi\Campaign[] $var

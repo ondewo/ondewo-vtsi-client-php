@@ -10,7 +10,8 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Filter conditions for ListReleaseGates. All fields are optional; multiple fields set at the same time are combined via logical AND.
+ * Filter conditions for ListReleaseGates. All fields are optional; multiple
+ * fields set at the same time are combined via logical AND.
  *
  * Generated from protobuf message <code>ondewo.nlu.LlmEvaluationReleaseGateFilter</code>
  */

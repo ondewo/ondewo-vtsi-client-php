@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Request to start the call with the active SIP session of the active SIP account
+ * <p>Request to start the call with the active SIP session of the active SIP account</p>
  *
  * Generated from protobuf message <code>ondewo.sip.SipStartCallRequest</code>
  */

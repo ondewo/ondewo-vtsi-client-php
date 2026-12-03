@@ -8,7 +8,8 @@ namespace Ondewo\Sip;
 use UnexpectedValueException;
 
 /**
- * Owner of a media control hold. Each owner holds its own mute and pause; releasing one owner's hold never releases another owner's
+ * <p>Owner of a media control hold. Each owner holds its own mute and pause; releasing one owner's hold never releases
+ * another owner's</p>
  *
  * Protobuf type <code>ondewo.sip.MediaControlOwner</code>
  */

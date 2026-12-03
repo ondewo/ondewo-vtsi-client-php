@@ -343,6 +343,24 @@ class Campaign extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>bool outside_calling_window = 23;</code>
      */
     protected $outside_calling_window = false;
+    /**
+     * Optional. The conversation outcomes a client calculates for every call of the campaign, e.g. whether the
+     * callee was interested, see
+     * <a href="index.html#ondewo.vtsi.CampaignOutcomeConfiguration">CampaignOutcomeConfiguration</a>. The server
+     * stores and returns the list and never evaluates it: no outcome changes how a call is placed. Empty (the
+     * default) means none. At most 50 outcomes, each <code>display_name</code> unique in the campaign; an invalid
+     * list is rejected with <code>INVALID_ARGUMENT</code> naming the problem, e.g.
+     * <code>outcome_configurations[2].display_name</code>. Settable on <code>CreateCampaign</code>,
+     * <code>CampaignAssignment.new_campaign</code> and copied by <code>CloneCampaign</code>; updatable with the
+     * <code>update_mask</code> path <code>outcome_configurations</code>, which replaces the whole list (an empty
+     * list removes every outcome); a path below it is rejected. Returned by every RPC that returns a
+     * <code>Campaign</code>, except: <code>ListCampaigns</code> returns it ONLY when its <code>field_mask</code>
+     * names it, and it is left empty in <code>StreamCampaignStatusResponse.campaigns</code> and in the
+     * <code>campaign</code> of the <code>Add*ToCampaign</code> responses (read it with <code>GetCampaign</code>).
+     *
+     * Generated from protobuf field <code>repeated .ondewo.vtsi.CampaignOutcomeConfiguration outcome_configurations = 24;</code>
+     */
+    private $outcome_configurations;
 
     /**
      * Constructor.
@@ -584,6 +602,20 @@ class Campaign extends \Google\Protobuf\Internal\Message
      *           another state). Evaluated when the campaign is read, so it is exact for the moment of the response;
      *           <code>VTSI_EVENT_CAMPAIGN_CALLING_WINDOW_OPENED</code> / <code>..._CLOSED</code> report the edges of a
      *           running campaign. Returned like <code>calling_window</code>.
+     *     @type \Ondewo\Vtsi\CampaignOutcomeConfiguration[] $outcome_configurations
+     *           Optional. The conversation outcomes a client calculates for every call of the campaign, e.g. whether the
+     *           callee was interested, see
+     *           <a href="index.html#ondewo.vtsi.CampaignOutcomeConfiguration">CampaignOutcomeConfiguration</a>. The server
+     *           stores and returns the list and never evaluates it: no outcome changes how a call is placed. Empty (the
+     *           default) means none. At most 50 outcomes, each <code>display_name</code> unique in the campaign; an invalid
+     *           list is rejected with <code>INVALID_ARGUMENT</code> naming the problem, e.g.
+     *           <code>outcome_configurations[2].display_name</code>. Settable on <code>CreateCampaign</code>,
+     *           <code>CampaignAssignment.new_campaign</code> and copied by <code>CloneCampaign</code>; updatable with the
+     *           <code>update_mask</code> path <code>outcome_configurations</code>, which replaces the whole list (an empty
+     *           list removes every outcome); a path below it is rejected. Returned by every RPC that returns a
+     *           <code>Campaign</code>, except: <code>ListCampaigns</code> returns it ONLY when its <code>field_mask</code>
+     *           names it, and it is left empty in <code>StreamCampaignStatusResponse.campaigns</code> and in the
+     *           <code>campaign</code> of the <code>Add*ToCampaign</code> responses (read it with <code>GetCampaign</code>).
      * }
      */
     public function __construct($data = NULL) {
@@ -1649,6 +1681,56 @@ class Campaign extends \Google\Protobuf\Internal\Message
     public function setOutsideCallingWindow(bool $var)
     {
         $this->outside_calling_window = $var;
+
+        return $this;
+    }
+
+    /**
+     * Optional. The conversation outcomes a client calculates for every call of the campaign, e.g. whether the
+     * callee was interested, see
+     * <a href="index.html#ondewo.vtsi.CampaignOutcomeConfiguration">CampaignOutcomeConfiguration</a>. The server
+     * stores and returns the list and never evaluates it: no outcome changes how a call is placed. Empty (the
+     * default) means none. At most 50 outcomes, each <code>display_name</code> unique in the campaign; an invalid
+     * list is rejected with <code>INVALID_ARGUMENT</code> naming the problem, e.g.
+     * <code>outcome_configurations[2].display_name</code>. Settable on <code>CreateCampaign</code>,
+     * <code>CampaignAssignment.new_campaign</code> and copied by <code>CloneCampaign</code>; updatable with the
+     * <code>update_mask</code> path <code>outcome_configurations</code>, which replaces the whole list (an empty
+     * list removes every outcome); a path below it is rejected. Returned by every RPC that returns a
+     * <code>Campaign</code>, except: <code>ListCampaigns</code> returns it ONLY when its <code>field_mask</code>
+     * names it, and it is left empty in <code>StreamCampaignStatusResponse.campaigns</code> and in the
+     * <code>campaign</code> of the <code>Add*ToCampaign</code> responses (read it with <code>GetCampaign</code>).
+     *
+     * Generated from protobuf field <code>repeated .ondewo.vtsi.CampaignOutcomeConfiguration outcome_configurations = 24;</code>
+     * @return RepeatedField<\Ondewo\Vtsi\CampaignOutcomeConfiguration>
+     */
+    public function getOutcomeConfigurations()
+    {
+        return $this->outcome_configurations;
+    }
+
+    /**
+     * Optional. The conversation outcomes a client calculates for every call of the campaign, e.g. whether the
+     * callee was interested, see
+     * <a href="index.html#ondewo.vtsi.CampaignOutcomeConfiguration">CampaignOutcomeConfiguration</a>. The server
+     * stores and returns the list and never evaluates it: no outcome changes how a call is placed. Empty (the
+     * default) means none. At most 50 outcomes, each <code>display_name</code> unique in the campaign; an invalid
+     * list is rejected with <code>INVALID_ARGUMENT</code> naming the problem, e.g.
+     * <code>outcome_configurations[2].display_name</code>. Settable on <code>CreateCampaign</code>,
+     * <code>CampaignAssignment.new_campaign</code> and copied by <code>CloneCampaign</code>; updatable with the
+     * <code>update_mask</code> path <code>outcome_configurations</code>, which replaces the whole list (an empty
+     * list removes every outcome); a path below it is rejected. Returned by every RPC that returns a
+     * <code>Campaign</code>, except: <code>ListCampaigns</code> returns it ONLY when its <code>field_mask</code>
+     * names it, and it is left empty in <code>StreamCampaignStatusResponse.campaigns</code> and in the
+     * <code>campaign</code> of the <code>Add*ToCampaign</code> responses (read it with <code>GetCampaign</code>).
+     *
+     * Generated from protobuf field <code>repeated .ondewo.vtsi.CampaignOutcomeConfiguration outcome_configurations = 24;</code>
+     * @param \Ondewo\Vtsi\CampaignOutcomeConfiguration[] $var
+     * @return $this
+     */
+    public function setOutcomeConfigurations(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Ondewo\Vtsi\CampaignOutcomeConfiguration::class);
+        $this->outcome_configurations = $arr;
 
         return $this;
     }

@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Counters of a <code>SipStreamCallAudio</code> stream, sent periodically
+ * <p>Counters of a <code>SipStreamCallAudio</code> stream, sent periodically</p>
  *
  * Generated from protobuf message <code>ondewo.sip.SipCallAudioStats</code>
  */

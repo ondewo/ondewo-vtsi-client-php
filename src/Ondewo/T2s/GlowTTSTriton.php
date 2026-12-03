@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * GlowTTSTriton message contains settings for the GlowTTS Triton inference.
+ * <p>GlowTTSTriton message contains settings for the GlowTTS Triton inference.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.GlowTTSTriton</code>
  */

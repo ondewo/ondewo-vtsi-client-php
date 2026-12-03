@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * PostProcessors contains configurations for post-processors.
+ * <p>PostProcessors contains configurations for post-processors.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.PostProcessors</code>
  */

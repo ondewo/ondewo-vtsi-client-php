@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * LanguageModels contains information about language models.
+ * <p>LanguageModels contains information about language models.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.LanguageModels</code>
  */

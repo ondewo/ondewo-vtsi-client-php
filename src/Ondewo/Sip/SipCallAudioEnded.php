@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Sent once when a <code>SipStreamCallAudio</code> stream ends normally
+ * <p>Sent once when a <code>SipStreamCallAudio</code> stream ends normally</p>
  *
  * Generated from protobuf message <code>ondewo.sip.SipCallAudioEnded</code>
  */

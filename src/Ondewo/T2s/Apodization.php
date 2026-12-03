@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Apodization message contains settings for apodization postprocessing.
+ * <p>Apodization message contains settings for apodization postprocessing.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.Apodization</code>
  */

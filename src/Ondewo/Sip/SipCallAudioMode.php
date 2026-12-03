@@ -8,7 +8,7 @@ namespace Ondewo\Sip;
 use UnexpectedValueException;
 
 /**
- * Mode of a <code>SipStreamCallAudio</code> stream
+ * <p>Mode of a <code>SipStreamCallAudio</code> stream</p>
  *
  * Protobuf type <code>ondewo.sip.SipCallAudioMode</code>
  */

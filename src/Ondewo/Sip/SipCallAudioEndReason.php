@@ -8,7 +8,7 @@ namespace Ondewo\Sip;
 use UnexpectedValueException;
 
 /**
- * Why a <code>SipStreamCallAudio</code> stream ended
+ * <p>Why a <code>SipStreamCallAudio</code> stream ended</p>
  *
  * Protobuf type <code>ondewo.sip.SipCallAudioEndReason</code>
  */

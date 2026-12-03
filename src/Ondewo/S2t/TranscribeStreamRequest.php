@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Request to transcribe an audio stream
+ * <p>Request to transcribe an audio stream</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.TranscribeStreamRequest</code>
  */

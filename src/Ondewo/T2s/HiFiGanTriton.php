@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * HiFiGanTriton message contains settings for the HiFiGan Triton inference.
+ * <p>HiFiGanTriton message contains settings for the HiFiGan Triton inference.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.HiFiGanTriton</code>
  */

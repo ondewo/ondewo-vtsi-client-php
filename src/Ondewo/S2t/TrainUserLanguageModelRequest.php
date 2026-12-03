@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * TrainUserLanguageModelRequest is used to request the training of a user-specific language model.
+ * <p>TrainUserLanguageModelRequest is used to request the training of a user-specific language model.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.TrainUserLanguageModelRequest</code>
  */

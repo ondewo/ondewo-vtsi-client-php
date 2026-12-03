@@ -10,7 +10,8 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * One turn of the conversation context of the turn detection, read only by <code>TurnDetectionEndOfUtteranceLlmOptions</code>.
+ * <p>One turn of the conversation context of the turn detection, read only by
+ * <code>TurnDetectionEndOfUtteranceLlmOptions</code>.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.TurnDetectionContextTurn</code>
  */

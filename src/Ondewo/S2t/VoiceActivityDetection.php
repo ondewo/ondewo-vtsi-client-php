@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * VoiceActivityDetection contains information about voice activity detection settings.
+ * <p>VoiceActivityDetection contains information about voice activity detection settings.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.VoiceActivityDetection</code>
  */

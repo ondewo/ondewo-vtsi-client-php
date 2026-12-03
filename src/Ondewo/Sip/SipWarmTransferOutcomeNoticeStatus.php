@@ -8,7 +8,7 @@ namespace Ondewo\Sip;
 use UnexpectedValueException;
 
 /**
- * Answer of the speech-to-speech pipeline to a <code>SipWarmTransferOutcomeNotice</code>
+ * <p>Answer of the speech-to-speech pipeline to a <code>SipWarmTransferOutcomeNotice</code></p>
  *
  * Protobuf type <code>ondewo.sip.SipWarmTransferOutcomeNoticeStatus</code>
  */

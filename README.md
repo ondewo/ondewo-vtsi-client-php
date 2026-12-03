@@ -69,7 +69,7 @@ The client version tracks the ONDEWO VTSI API in major and minor version, so pin
 matches the server you talk to:
 
 ```bash
-composer require ondewo/vtsi-client-php:^9.0
+composer require ondewo/vtsi-client-php:^9.7
 ```
 
 or, in `composer.json`:
@@ -77,7 +77,7 @@ or, in `composer.json`:
 ```json
 {
   "require": {
-    "ondewo/vtsi-client-php": "^9.0"
+    "ondewo/vtsi-client-php": "^9.7"
   }
 }
 ```
@@ -119,7 +119,7 @@ make setup_developer_environment_locally
 ```
 .
 ├── ondewo-vtsi-api              <----- submodule: the .proto definitions (ondewo/ = the services, google/ = imports)
-├── ondewo-proto-compiler   <----- submodule: the compiler images, pinned to tags/5.15.7
+├── ondewo-proto-compiler   <----- submodule: the compiler images, pinned to tags/5.17.0
 ├── auth                    <----- HAND-WRITTEN sources (ClientConfig: TLS / mutual TLS / Keycloak, bearer token, Keycloak token provider)
 ├── src                     <----- GENERATED stubs, committed - compiler-owned, wiped on every generation run
 │   ├── GPBMetadata         <----- descriptor bootstrap, one class per .proto

@@ -50,9 +50,10 @@ class ListCampaignsRequest extends \Google\Protobuf\Internal\Message
      * relative to the <code>Campaign</code> message (no <code>campaigns.</code> prefix), as in
      * <a href="index.html#ondewo.vtsi.GetCampaignRequest">GetCampaignRequest.field_mask</a>.
      * <code>name</code> is always populated. Unset or empty returns every field EXCEPT
-     * <code>campaign_callers</code> and <code>campaign_callers_truncated</code>, which are populated only when
-     * the mask names them explicitly (a page of full caller lists could exceed gRPC&apos;s default 4 MiB message
-     * limit). When the mask names either of them, the page holds at most 20 campaigns: a larger
+     * <code>campaign_callers</code>, <code>campaign_callers_truncated</code> and
+     * <code>outcome_configurations</code>, which are populated only when the mask names them explicitly (a page
+     * of full caller lists or outcome lists could exceed gRPC&apos;s default 4 MiB message limit). When the mask
+     * names either of the caller fields, the page holds at most 20 campaigns: a larger
      * <code>page_size</code> is clamped to 20 (not rejected). For the complete, paginated callers of one
      * campaign use <code>Calls.ListCallers</code> with the campaign selector. An unknown path is rejected with
      * <code>INVALID_ARGUMENT</code> naming it. Not part of the paging contract: a <code>page_token</code> stays
@@ -95,9 +96,10 @@ class ListCampaignsRequest extends \Google\Protobuf\Internal\Message
      *           relative to the <code>Campaign</code> message (no <code>campaigns.</code> prefix), as in
      *           <a href="index.html#ondewo.vtsi.GetCampaignRequest">GetCampaignRequest.field_mask</a>.
      *           <code>name</code> is always populated. Unset or empty returns every field EXCEPT
-     *           <code>campaign_callers</code> and <code>campaign_callers_truncated</code>, which are populated only when
-     *           the mask names them explicitly (a page of full caller lists could exceed gRPC&apos;s default 4 MiB message
-     *           limit). When the mask names either of them, the page holds at most 20 campaigns: a larger
+     *           <code>campaign_callers</code>, <code>campaign_callers_truncated</code> and
+     *           <code>outcome_configurations</code>, which are populated only when the mask names them explicitly (a page
+     *           of full caller lists or outcome lists could exceed gRPC&apos;s default 4 MiB message limit). When the mask
+     *           names either of the caller fields, the page holds at most 20 campaigns: a larger
      *           <code>page_size</code> is clamped to 20 (not rejected). For the complete, paginated callers of one
      *           campaign use <code>Calls.ListCallers</code> with the campaign selector. An unknown path is rejected with
      *           <code>INVALID_ARGUMENT</code> naming it. Not part of the paging contract: a <code>page_token</code> stays
@@ -252,9 +254,10 @@ class ListCampaignsRequest extends \Google\Protobuf\Internal\Message
      * relative to the <code>Campaign</code> message (no <code>campaigns.</code> prefix), as in
      * <a href="index.html#ondewo.vtsi.GetCampaignRequest">GetCampaignRequest.field_mask</a>.
      * <code>name</code> is always populated. Unset or empty returns every field EXCEPT
-     * <code>campaign_callers</code> and <code>campaign_callers_truncated</code>, which are populated only when
-     * the mask names them explicitly (a page of full caller lists could exceed gRPC&apos;s default 4 MiB message
-     * limit). When the mask names either of them, the page holds at most 20 campaigns: a larger
+     * <code>campaign_callers</code>, <code>campaign_callers_truncated</code> and
+     * <code>outcome_configurations</code>, which are populated only when the mask names them explicitly (a page
+     * of full caller lists or outcome lists could exceed gRPC&apos;s default 4 MiB message limit). When the mask
+     * names either of the caller fields, the page holds at most 20 campaigns: a larger
      * <code>page_size</code> is clamped to 20 (not rejected). For the complete, paginated callers of one
      * campaign use <code>Calls.ListCallers</code> with the campaign selector. An unknown path is rejected with
      * <code>INVALID_ARGUMENT</code> naming it. Not part of the paging contract: a <code>page_token</code> stays
@@ -283,9 +286,10 @@ class ListCampaignsRequest extends \Google\Protobuf\Internal\Message
      * relative to the <code>Campaign</code> message (no <code>campaigns.</code> prefix), as in
      * <a href="index.html#ondewo.vtsi.GetCampaignRequest">GetCampaignRequest.field_mask</a>.
      * <code>name</code> is always populated. Unset or empty returns every field EXCEPT
-     * <code>campaign_callers</code> and <code>campaign_callers_truncated</code>, which are populated only when
-     * the mask names them explicitly (a page of full caller lists could exceed gRPC&apos;s default 4 MiB message
-     * limit). When the mask names either of them, the page holds at most 20 campaigns: a larger
+     * <code>campaign_callers</code>, <code>campaign_callers_truncated</code> and
+     * <code>outcome_configurations</code>, which are populated only when the mask names them explicitly (a page
+     * of full caller lists or outcome lists could exceed gRPC&apos;s default 4 MiB message limit). When the mask
+     * names either of the caller fields, the page holds at most 20 campaigns: a larger
      * <code>page_size</code> is clamped to 20 (not rejected). For the complete, paginated callers of one
      * campaign use <code>Calls.ListCallers</code> with the campaign selector. An unknown path is rejected with
      * <code>INVALID_ARGUMENT</code> naming it. Not part of the paging contract: a <code>page_token</code> stays

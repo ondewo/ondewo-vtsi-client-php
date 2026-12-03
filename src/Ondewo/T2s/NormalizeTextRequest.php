@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * NormalizeTextRequest message is used to request text normalization.
+ * <p>NormalizeTextRequest message is used to request text normalization.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.NormalizeTextRequest</code>
  */

@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Wav2VecTriton contains information about the Wav2Vec model using Triton.
+ * <p>Wav2VecTriton contains information about the Wav2Vec model using Triton.</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.Wav2VecTriton</code>
  */

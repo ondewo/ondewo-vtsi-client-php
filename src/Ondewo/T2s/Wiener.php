@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Wiener message contains settings for Wiener postprocessing.
+ * <p>Wiener message contains settings for Wiener postprocessing.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.Wiener</code>
  */

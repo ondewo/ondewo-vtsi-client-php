@@ -43,7 +43,8 @@ class CampaignAssignment extends \Google\Protobuf\Internal\Message
      *           Create a new campaign with these settings, in the enclosing request&apos;s project, and add the
      *           calls to it. Only <code>display_name</code>, <code>max_parallel_calls</code>,
      *           <code>max_attempts</code>, <code>retry_delay</code>, <code>campaign_common_services_config</code>,
-     *           <code>campaign_sip_caller_config</code> and <code>calling_window</code> are read; output-only fields
+     *           <code>campaign_sip_caller_config</code>, <code>calling_window</code> and
+     *           <code>outcome_configurations</code> are read; output-only fields
      *           (<code>calling_window.next_window_start</code> included) must be unset. Its call defaults are
      *           checked as on <code>CreateCampaign</code> and then apply to the calls of this request and to every
      *           later call of the campaign exactly as described at
@@ -102,7 +103,8 @@ class CampaignAssignment extends \Google\Protobuf\Internal\Message
      * Create a new campaign with these settings, in the enclosing request&apos;s project, and add the
      * calls to it. Only <code>display_name</code>, <code>max_parallel_calls</code>,
      * <code>max_attempts</code>, <code>retry_delay</code>, <code>campaign_common_services_config</code>,
-     * <code>campaign_sip_caller_config</code> and <code>calling_window</code> are read; output-only fields
+     * <code>campaign_sip_caller_config</code>, <code>calling_window</code> and
+     * <code>outcome_configurations</code> are read; output-only fields
      * (<code>calling_window.next_window_start</code> included) must be unset. Its call defaults are
      * checked as on <code>CreateCampaign</code> and then apply to the calls of this request and to every
      * later call of the campaign exactly as described at
@@ -126,7 +128,8 @@ class CampaignAssignment extends \Google\Protobuf\Internal\Message
      * Create a new campaign with these settings, in the enclosing request&apos;s project, and add the
      * calls to it. Only <code>display_name</code>, <code>max_parallel_calls</code>,
      * <code>max_attempts</code>, <code>retry_delay</code>, <code>campaign_common_services_config</code>,
-     * <code>campaign_sip_caller_config</code> and <code>calling_window</code> are read; output-only fields
+     * <code>campaign_sip_caller_config</code>, <code>calling_window</code> and
+     * <code>outcome_configurations</code> are read; output-only fields
      * (<code>calling_window.next_window_start</code> included) must be unset. Its call defaults are
      * checked as on <code>CreateCampaign</code> and then apply to the calls of this request and to every
      * later call of the campaign exactly as described at

@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Request of <code>SipSendDtmf</code>
+ * <p>Request of <code>SipSendDtmf</code></p>
  *
  * Generated from protobuf message <code>ondewo.sip.SipSendDtmfRequest</code>
  */

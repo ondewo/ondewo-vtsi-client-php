@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * Represents the configuration for text-to-speech normalization.
+ * <p>Represents the configuration for text-to-speech normalization.</p>
  *
  * Generated from protobuf message <code>ondewo.t2s.T2SNormalization</code>
  */

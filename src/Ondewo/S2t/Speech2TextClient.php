@@ -19,7 +19,7 @@
 namespace Ondewo\S2t;
 
 /**
- * Speech-to-text service
+ * <p>Speech-to-text service</p>
  */
 class Speech2TextClient extends \Grpc\BaseStub {
 

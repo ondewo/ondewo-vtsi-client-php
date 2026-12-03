@@ -10,7 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
- * The response message for a transcribe file request
+ * <p>The response message for a transcribe file request</p>
  *
  * Generated from protobuf message <code>ondewo.s2t.TranscribeFileResponse</code>
  */
