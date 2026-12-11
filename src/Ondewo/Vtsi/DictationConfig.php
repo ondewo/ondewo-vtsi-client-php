@@ -106,12 +106,15 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
      * is expected, so that the speech-to-text service itself stops cutting between the groups (valid: 0 = off, or
      * 0.5 - 4; default: 0). Applies while an expected value other than a read-back confirmation is known, so it
      * needs <code>expected_input_enabled</code> (not <code>hold_enabled</code>); after the turn the minimum silence
-     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. It only takes effect when the call&apos;s
-     * speech-to-text configuration carries a <code>pyannote</code> block (supplied in
-     * <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created from
-     * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it) and
-     * the restore value is known (set, or a minimum silence in that block), and it needs a speech-to-text service
-     * that accepts the change mid-call. A value between 0 and 0.5 is refused with
+     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. The speech-to-speech service reads the
+     * voice activity detection of the call&apos;s speech-to-text pipeline. On a Pyannote pipeline it sets
+     * <code>pyannote.min_duration_off</code>, and only when the call&apos;s speech-to-text configuration carries a
+     * <code>pyannote</code> block (supplied in <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created
+     * from <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it).
+     * On a Silero pipeline (e.g. the native nemotron streaming pipelines) it sets
+     * <code>silero.min_silence_duration_ms</code> (1000 x this value), with or without a <code>silero</code> block.
+     * It needs the restore value to be known (set, or a minimum silence in that block, or on a Silero pipeline the
+     * pipeline&apos;s own), and a speech-to-text service that accepts the change mid-call. A value between 0 and 0.5 is refused with
      * <code>INVALID_ARGUMENT</code>. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_SECONDS</code>
      *
@@ -120,7 +123,8 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
     protected $s2t_slot_min_duration_off_seconds = null;
     /**
      * Optional: Minimum silence in seconds restored on the speech-to-text service after a turn with an expected value
-     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration). Set it to
+     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration, and on a
+     * Silero pipeline else the pipeline&apos;s own <code>silero.min_silence_duration_ms</code>). Set it to
      * the pipeline&apos;s normal minimum silence when the speech-to-text configuration carries none; without any
      * restore value, <code>s2t_slot_min_duration_off_seconds</code> stays off. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_RESTORE_SECONDS</code>
@@ -193,17 +197,21 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
      *           is expected, so that the speech-to-text service itself stops cutting between the groups (valid: 0 = off, or
      *           0.5 - 4; default: 0). Applies while an expected value other than a read-back confirmation is known, so it
      *           needs <code>expected_input_enabled</code> (not <code>hold_enabled</code>); after the turn the minimum silence
-     *           is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. It only takes effect when the call&apos;s
-     *           speech-to-text configuration carries a <code>pyannote</code> block (supplied in
-     *           <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created from
-     *           <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it) and
-     *           the restore value is known (set, or a minimum silence in that block), and it needs a speech-to-text service
-     *           that accepts the change mid-call. A value between 0 and 0.5 is refused with
+     *           is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. The speech-to-speech service reads the
+     *           voice activity detection of the call&apos;s speech-to-text pipeline. On a Pyannote pipeline it sets
+     *           <code>pyannote.min_duration_off</code>, and only when the call&apos;s speech-to-text configuration carries a
+     *           <code>pyannote</code> block (supplied in <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created
+     *           from <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it).
+     *           On a Silero pipeline (e.g. the native nemotron streaming pipelines) it sets
+     *           <code>silero.min_silence_duration_ms</code> (1000 x this value), with or without a <code>silero</code> block.
+     *           It needs the restore value to be known (set, or a minimum silence in that block, or on a Silero pipeline the
+     *           pipeline&apos;s own), and a speech-to-text service that accepts the change mid-call. A value between 0 and 0.5 is refused with
      *           <code>INVALID_ARGUMENT</code>. Deployment setting:
      *           <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_SECONDS</code>
      *     @type float $s2t_slot_min_duration_off_restore_seconds
      *           Optional: Minimum silence in seconds restored on the speech-to-text service after a turn with an expected value
-     *           (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration). Set it to
+     *           (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration, and on a
+     *           Silero pipeline else the pipeline&apos;s own <code>silero.min_silence_duration_ms</code>). Set it to
      *           the pipeline&apos;s normal minimum silence when the speech-to-text configuration carries none; without any
      *           restore value, <code>s2t_slot_min_duration_off_seconds</code> stays off. Deployment setting:
      *           <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_RESTORE_SECONDS</code>
@@ -533,12 +541,15 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
      * is expected, so that the speech-to-text service itself stops cutting between the groups (valid: 0 = off, or
      * 0.5 - 4; default: 0). Applies while an expected value other than a read-back confirmation is known, so it
      * needs <code>expected_input_enabled</code> (not <code>hold_enabled</code>); after the turn the minimum silence
-     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. It only takes effect when the call&apos;s
-     * speech-to-text configuration carries a <code>pyannote</code> block (supplied in
-     * <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created from
-     * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it) and
-     * the restore value is known (set, or a minimum silence in that block), and it needs a speech-to-text service
-     * that accepts the change mid-call. A value between 0 and 0.5 is refused with
+     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. The speech-to-speech service reads the
+     * voice activity detection of the call&apos;s speech-to-text pipeline. On a Pyannote pipeline it sets
+     * <code>pyannote.min_duration_off</code>, and only when the call&apos;s speech-to-text configuration carries a
+     * <code>pyannote</code> block (supplied in <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created
+     * from <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it).
+     * On a Silero pipeline (e.g. the native nemotron streaming pipelines) it sets
+     * <code>silero.min_silence_duration_ms</code> (1000 x this value), with or without a <code>silero</code> block.
+     * It needs the restore value to be known (set, or a minimum silence in that block, or on a Silero pipeline the
+     * pipeline&apos;s own), and a speech-to-text service that accepts the change mid-call. A value between 0 and 0.5 is refused with
      * <code>INVALID_ARGUMENT</code>. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_SECONDS</code>
      *
@@ -565,12 +576,15 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
      * is expected, so that the speech-to-text service itself stops cutting between the groups (valid: 0 = off, or
      * 0.5 - 4; default: 0). Applies while an expected value other than a read-back confirmation is known, so it
      * needs <code>expected_input_enabled</code> (not <code>hold_enabled</code>); after the turn the minimum silence
-     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. It only takes effect when the call&apos;s
-     * speech-to-text configuration carries a <code>pyannote</code> block (supplied in
-     * <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created from
-     * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it) and
-     * the restore value is known (set, or a minimum silence in that block), and it needs a speech-to-text service
-     * that accepts the change mid-call. A value between 0 and 0.5 is refused with
+     * is set back to <code>s2t_slot_min_duration_off_restore_seconds</code>. The speech-to-speech service reads the
+     * voice activity detection of the call&apos;s speech-to-text pipeline. On a Pyannote pipeline it sets
+     * <code>pyannote.min_duration_off</code>, and only when the call&apos;s speech-to-text configuration carries a
+     * <code>pyannote</code> block (supplied in <code>S2tVtsiConfig.s2t_transcribe_request_config</code>, or created
+     * from <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> on a deployment that supports creating it).
+     * On a Silero pipeline (e.g. the native nemotron streaming pipelines) it sets
+     * <code>silero.min_silence_duration_ms</code> (1000 x this value), with or without a <code>silero</code> block.
+     * It needs the restore value to be known (set, or a minimum silence in that block, or on a Silero pipeline the
+     * pipeline&apos;s own), and a speech-to-text service that accepts the change mid-call. A value between 0 and 0.5 is refused with
      * <code>INVALID_ARGUMENT</code>. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_SECONDS</code>
      *
@@ -587,7 +601,8 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
 
     /**
      * Optional: Minimum silence in seconds restored on the speech-to-text service after a turn with an expected value
-     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration). Set it to
+     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration, and on a
+     * Silero pipeline else the pipeline&apos;s own <code>silero.min_silence_duration_ms</code>). Set it to
      * the pipeline&apos;s normal minimum silence when the speech-to-text configuration carries none; without any
      * restore value, <code>s2t_slot_min_duration_off_seconds</code> stays off. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_RESTORE_SECONDS</code>
@@ -612,7 +627,8 @@ class DictationConfig extends \Google\Protobuf\Internal\Message
 
     /**
      * Optional: Minimum silence in seconds restored on the speech-to-text service after a turn with an expected value
-     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration). Set it to
+     * (valid range: 0.05 - 4; default: the minimum silence of the call&apos;s speech-to-text configuration, and on a
+     * Silero pipeline else the pipeline&apos;s own <code>silero.min_silence_duration_ms</code>). Set it to
      * the pipeline&apos;s normal minimum silence when the speech-to-text configuration carries none; without any
      * restore value, <code>s2t_slot_min_duration_off_seconds</code> stays off. Deployment setting:
      * <code>ONDEWO_VTSI_CSI_DICTATION_S2T_SLOT_MIN_DURATION_OFF_RESTORE_SECONDS</code>

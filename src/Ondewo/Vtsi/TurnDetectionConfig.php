@@ -35,7 +35,8 @@ class TurnDetectionConfig extends \Google\Protobuf\Internal\Message
      * <code>turn_eagerness</code> (e.g. 1.0 with <code>PATIENT</code> becomes 1.7 s, clamped to 10). Unset keeps
      * the minimum silence of the call&apos;s speech-to-text pipeline. It is delivered only where the call&apos;s
      * speech-to-text configuration can carry it: when <code>S2tVtsiConfig.s2t_transcribe_request_config</code>
-     * contains a <code>pyannote</code> block, or when the deployment declares a pyannote speech-to-text pipeline
+     * contains a <code>pyannote</code> block, or a <code>silero</code> block (sent as its
+     * <code>min_silence_duration_ms</code>, in milliseconds), or when the deployment declares a pyannote speech-to-text pipeline
      * (<code>ONDEWO_VTSI_S2T_PYANNOTE_PARTIAL_BLOCK_SUPPORTED=True</code>); otherwise the value is not applied and
      * the VTSI server logs a warning naming the call. A larger value lets a hesitant caller pause longer, at the
      * cost of a longer wait before every answer. When both delays are set it must not be larger than
@@ -273,7 +274,8 @@ class TurnDetectionConfig extends \Google\Protobuf\Internal\Message
      *           <code>turn_eagerness</code> (e.g. 1.0 with <code>PATIENT</code> becomes 1.7 s, clamped to 10). Unset keeps
      *           the minimum silence of the call&apos;s speech-to-text pipeline. It is delivered only where the call&apos;s
      *           speech-to-text configuration can carry it: when <code>S2tVtsiConfig.s2t_transcribe_request_config</code>
-     *           contains a <code>pyannote</code> block, or when the deployment declares a pyannote speech-to-text pipeline
+     *           contains a <code>pyannote</code> block, or a <code>silero</code> block (sent as its
+     *           <code>min_silence_duration_ms</code>, in milliseconds), or when the deployment declares a pyannote speech-to-text pipeline
      *           (<code>ONDEWO_VTSI_S2T_PYANNOTE_PARTIAL_BLOCK_SUPPORTED=True</code>); otherwise the value is not applied and
      *           the VTSI server logs a warning naming the call. A larger value lets a hesitant caller pause longer, at the
      *           cost of a longer wait before every answer. When both delays are set it must not be larger than
@@ -460,7 +462,8 @@ class TurnDetectionConfig extends \Google\Protobuf\Internal\Message
      * <code>turn_eagerness</code> (e.g. 1.0 with <code>PATIENT</code> becomes 1.7 s, clamped to 10). Unset keeps
      * the minimum silence of the call&apos;s speech-to-text pipeline. It is delivered only where the call&apos;s
      * speech-to-text configuration can carry it: when <code>S2tVtsiConfig.s2t_transcribe_request_config</code>
-     * contains a <code>pyannote</code> block, or when the deployment declares a pyannote speech-to-text pipeline
+     * contains a <code>pyannote</code> block, or a <code>silero</code> block (sent as its
+     * <code>min_silence_duration_ms</code>, in milliseconds), or when the deployment declares a pyannote speech-to-text pipeline
      * (<code>ONDEWO_VTSI_S2T_PYANNOTE_PARTIAL_BLOCK_SUPPORTED=True</code>); otherwise the value is not applied and
      * the VTSI server logs a warning naming the call. A larger value lets a hesitant caller pause longer, at the
      * cost of a longer wait before every answer. When both delays are set it must not be larger than
@@ -491,7 +494,8 @@ class TurnDetectionConfig extends \Google\Protobuf\Internal\Message
      * <code>turn_eagerness</code> (e.g. 1.0 with <code>PATIENT</code> becomes 1.7 s, clamped to 10). Unset keeps
      * the minimum silence of the call&apos;s speech-to-text pipeline. It is delivered only where the call&apos;s
      * speech-to-text configuration can carry it: when <code>S2tVtsiConfig.s2t_transcribe_request_config</code>
-     * contains a <code>pyannote</code> block, or when the deployment declares a pyannote speech-to-text pipeline
+     * contains a <code>pyannote</code> block, or a <code>silero</code> block (sent as its
+     * <code>min_silence_duration_ms</code>, in milliseconds), or when the deployment declares a pyannote speech-to-text pipeline
      * (<code>ONDEWO_VTSI_S2T_PYANNOTE_PARTIAL_BLOCK_SUPPORTED=True</code>); otherwise the value is not applied and
      * the VTSI server logs a warning naming the call. A larger value lets a hesitant caller pause longer, at the
      * cost of a longer wait before every answer. When both delays are set it must not be larger than
