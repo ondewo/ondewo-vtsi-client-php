@@ -33,9 +33,12 @@ class S2tVtsiConfig extends \Google\Protobuf\Internal\Message
      * <code>TurnDetectionConfig</code> present, partial (not final) transcripts and the start-of-speech signal are
      * requested unless this config already says otherwise.
      * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> is applied through the <code>pyannote</code>
-     * block of this config. Supply a <code>pyannote</code> block when you set it: without one the delay is applied
-     * only where the deployment supports creating the block, and is otherwise dropped with a warning in the server
-     * log.</p>
+     * block of this config, or, on a pipeline whose voice activity detection is Silero (e.g. the native nemotron
+     * streaming pipelines), through its <code>silero</code> block as <code>min_silence_duration_ms</code> (1000 x the
+     * delay). Supply the block that matches the pipeline when you set it: ondewo-s2t ignores a <code>pyannote</code>
+     * block on a Silero pipeline and refuses a <code>silero</code> block on a Pyannote pipeline. Without either block
+     * the delay is applied only where the deployment supports creating a <code>pyannote</code> block (VTSI never
+     * creates a <code>silero</code> block), and is otherwise dropped with a warning in the server log.</p>
      *
      * Generated from protobuf field <code>.ondewo.s2t.TranscribeRequestConfig s2t_transcribe_request_config = 2;</code>
      */
@@ -76,9 +79,12 @@ class S2tVtsiConfig extends \Google\Protobuf\Internal\Message
      *           <code>TurnDetectionConfig</code> present, partial (not final) transcripts and the start-of-speech signal are
      *           requested unless this config already says otherwise.
      *           <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> is applied through the <code>pyannote</code>
-     *           block of this config. Supply a <code>pyannote</code> block when you set it: without one the delay is applied
-     *           only where the deployment supports creating the block, and is otherwise dropped with a warning in the server
-     *           log.</p>
+     *           block of this config, or, on a pipeline whose voice activity detection is Silero (e.g. the native nemotron
+     *           streaming pipelines), through its <code>silero</code> block as <code>min_silence_duration_ms</code> (1000 x the
+     *           delay). Supply the block that matches the pipeline when you set it: ondewo-s2t ignores a <code>pyannote</code>
+     *           block on a Silero pipeline and refuses a <code>silero</code> block on a Pyannote pipeline. Without either block
+     *           the delay is applied only where the deployment supports creating a <code>pyannote</code> block (VTSI never
+     *           creates a <code>silero</code> block), and is otherwise dropped with a warning in the server log.</p>
      *     @type string $failure_sip_trigger
      *           Optional: What the call does when the S2T service stays unreachable after all retries, i.e. when the bot can
      *           no longer hear the caller:
@@ -144,9 +150,12 @@ class S2tVtsiConfig extends \Google\Protobuf\Internal\Message
      * <code>TurnDetectionConfig</code> present, partial (not final) transcripts and the start-of-speech signal are
      * requested unless this config already says otherwise.
      * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> is applied through the <code>pyannote</code>
-     * block of this config. Supply a <code>pyannote</code> block when you set it: without one the delay is applied
-     * only where the deployment supports creating the block, and is otherwise dropped with a warning in the server
-     * log.</p>
+     * block of this config, or, on a pipeline whose voice activity detection is Silero (e.g. the native nemotron
+     * streaming pipelines), through its <code>silero</code> block as <code>min_silence_duration_ms</code> (1000 x the
+     * delay). Supply the block that matches the pipeline when you set it: ondewo-s2t ignores a <code>pyannote</code>
+     * block on a Silero pipeline and refuses a <code>silero</code> block on a Pyannote pipeline. Without either block
+     * the delay is applied only where the deployment supports creating a <code>pyannote</code> block (VTSI never
+     * creates a <code>silero</code> block), and is otherwise dropped with a warning in the server log.</p>
      *
      * Generated from protobuf field <code>.ondewo.s2t.TranscribeRequestConfig s2t_transcribe_request_config = 2;</code>
      * @return \Ondewo\S2t\TranscribeRequestConfig|null
@@ -176,9 +185,12 @@ class S2tVtsiConfig extends \Google\Protobuf\Internal\Message
      * <code>TurnDetectionConfig</code> present, partial (not final) transcripts and the start-of-speech signal are
      * requested unless this config already says otherwise.
      * <code>TurnDetectionConfig.min_endpointing_delay_seconds</code> is applied through the <code>pyannote</code>
-     * block of this config. Supply a <code>pyannote</code> block when you set it: without one the delay is applied
-     * only where the deployment supports creating the block, and is otherwise dropped with a warning in the server
-     * log.</p>
+     * block of this config, or, on a pipeline whose voice activity detection is Silero (e.g. the native nemotron
+     * streaming pipelines), through its <code>silero</code> block as <code>min_silence_duration_ms</code> (1000 x the
+     * delay). Supply the block that matches the pipeline when you set it: ondewo-s2t ignores a <code>pyannote</code>
+     * block on a Silero pipeline and refuses a <code>silero</code> block on a Pyannote pipeline. Without either block
+     * the delay is applied only where the deployment supports creating a <code>pyannote</code> block (VTSI never
+     * creates a <code>silero</code> block), and is otherwise dropped with a warning in the server log.</p>
      *
      * Generated from protobuf field <code>.ondewo.s2t.TranscribeRequestConfig s2t_transcribe_request_config = 2;</code>
      * @param \Ondewo\S2t\TranscribeRequestConfig $var

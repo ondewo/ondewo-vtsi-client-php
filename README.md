@@ -69,7 +69,7 @@ The client version tracks the ONDEWO VTSI API in major and minor version, so pin
 matches the server you talk to:
 
 ```bash
-composer require ondewo/vtsi-client-php:^9.7
+composer require ondewo/vtsi-client-php:^9.8
 ```
 
 or, in `composer.json`:
@@ -77,7 +77,7 @@ or, in `composer.json`:
 ```json
 {
   "require": {
-    "ondewo/vtsi-client-php": "^9.7"
+    "ondewo/vtsi-client-php": "^9.8"
   }
 }
 ```
